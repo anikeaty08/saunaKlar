@@ -21,7 +21,7 @@
     "@saunaklar/objects": "0.1.0",
     "@saunaklar/pricing": "*",
     "pg": "^8.16.3",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "yaml": "^2.9.1",
     "zod": "^4.6.7"
   },
